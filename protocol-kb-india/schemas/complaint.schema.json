@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Complaint",
+  "type": "object",
+  "required": [
+    "complaint_id",
+    "name",
+    "prefix",
+    "nemsis_tag",
+    "in_scope_v1",
+    "region"
+  ],
+  "properties": {
+    "complaint_id": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "prefix": {
+      "type": "string"
+    },
+    "region": {
+      "const": "IN"
+    },
+    "nemsis_tag": {
+      "type": "object",
+      "required": [
+        "element",
+        "code",
+        "label",
+        "verified"
+      ]
+    },
+    "in_scope_v1": {
+      "type": "boolean"
+    }
+  }
+}

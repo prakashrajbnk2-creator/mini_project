@@ -1,0 +1,22 @@
+region: IN
+level: national
+languages_v1_0:
+- en-IN
+languages_v1_1:
+- hi
+- state language (to be chosen with the pilot state)
+state_layer:
+  status: not set
+  suggested_default: Karnataka (Bengaluru), because the team and console fixtures
+    are there; confirm with your guide
+emergency_numbers:
+  single_emergency_number: '112'
+  ambulance:
+  - '108'
+  - '102'
+  source: SRC-IN-002 p.20, p.53
+protocol_source_rule: a rule's primary source must be national (India) and at least
+  'read' (draft) or 'licence_ok' (freeze)
+excluded:
+- US, Canadian or other-country protocol text
+- real-call datasets from other regions

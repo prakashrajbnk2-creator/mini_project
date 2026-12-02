@@ -1,0 +1,5 @@
+pyyaml
+jsonschema
+rank_bm25
+rapidfuzz
+pytest

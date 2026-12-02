@@ -1,0 +1,4 @@
+kb/sources_private/
+build/*.sqlite
+__pycache__/
+.pytest_cache/

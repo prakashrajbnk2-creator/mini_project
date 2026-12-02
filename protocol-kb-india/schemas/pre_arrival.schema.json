@@ -1,0 +1,83 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PreArrival",
+  "type": "object",
+  "required": [
+    "pai_id",
+    "applies_when",
+    "steps",
+    "screening_questions",
+    "source",
+    "status",
+    "region"
+  ],
+  "properties": {
+    "pai_id": {
+      "type": "string",
+      "pattern": "^PAI-[A-Z-]+$"
+    },
+    "applies_when": {
+      "type": "string"
+    },
+    "region": {
+      "const": "IN"
+    },
+    "steps": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "screening_questions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "doc_id",
+        "section",
+        "page",
+        "url",
+        "licence"
+      ],
+      "properties": {
+        "doc_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "section": {
+          "type": "string",
+          "minLength": 1
+        },
+        "page": {
+          "type": "string",
+          "minLength": 1
+        },
+        "url": {
+          "type": "string",
+          "minLength": 1
+        },
+        "licence": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "todo": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "status": {
+      "enum": [
+        "draft",
+        "needs_source",
+        "reviewed"
+      ]
+    }
+  }
+}

@@ -1,0 +1,23 @@
+status: draft
+reviewed_by: null
+nas_tier_to_levels:
+  1 life-threatening or time-critical:
+  - D
+  - E
+  2 urgent, not immediately life-threatening:
+  - B
+  - C
+  3 non-emergency or transport only:
+  - A
+within_tier_rules:
+  E: cardiac or respiratory arrest, or imminent death (arrest pathway)
+  D: every other time-critical case, including anything the sources are silent on
+    within tier 1
+  C: not immediately life-threatening but the source asks for monitoring and early
+    transfer
+  B: tier 2 where the source says the condition is rarely life-threatening and no
+    red flag is present
+  A: non-emergency or transport request only
+source: SRC-IN-002 p.53-54
+conflict_rule: where sources are silent or conflict, take the higher level and flag
+  it

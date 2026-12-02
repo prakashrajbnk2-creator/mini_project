@@ -1,0 +1,34 @@
+# Region profile for the simulated dialogue dataset. Region: India (national). Everything here is INVENTED scenery:
+# no real names, addresses, phone numbers. Phrasing packs need an Indian speaker's check before use.
+region: IN
+level: national
+state_layer: {status: not set, suggested_default: "Karnataka (Bengaluru)", note: "confirm with your guide; decides the control-room partner and the second language"}
+language_v1_0: en-IN            # Hindi / state language in v1.1, after a native speaker checks the lexicon
+code_mixing_v1_0: false
+emergency_numbers: {single: "112", ambulance: ["108", "102"], source: "SRC-IN-002 p.20, p.53"}
+case_mix_guidance:
+  basis: "SRC-IN-001 p.1 (as read): road traffic injuries and time-sensitive medical emergencies such as heart attack and stroke make up a large share of Indian emergencies"
+  note: "No source gives a per-complaint percentage; do not invent one. Use level quotas from kb/levels.yaml and report the shortfall."
+caller_types:
+  - family member at home
+  - neighbour
+  - bystander at a roadside crash
+  - co-worker at a workplace
+  - passer-by at a bus stop or railway station
+  - patient calling for themselves
+  - teenager calling for a parent
+settings:               # generic, invented
+  - flat on an upper floor in a city apartment block
+  - house in a narrow lane
+  - highway roadside
+  - village house
+  - workplace canteen
+  - public transport stop
+noise_profiles:         # for the noisy copies (Whisper pass). Measure WER per level; compare with Svarah (en-IN) error profile
+  - traffic and horns
+  - crowd and shouting
+  - two-wheeler engine
+  - television or loudspeaker indoors
+  - rain
+speech_style: [plain en-IN, hurried and fragmented, formal en-IN]
+asr_reference_datasets: ["Svarah (en-IN accents, CC BY 4.0)", "Lahaja (Hindi accents, CC BY 4.0) for v1.1"]

@@ -1,0 +1,28 @@
+scale: A (least urgent) to E (most urgent). Under-triage costs more than over-triage;
+  where sources are silent or conflict, take the higher level.
+tiers_basis: 'SRC-IN-002 section 10.2, p.53-54: three call categories. Splitting them
+  into five levels is a draft mapping for the clinician to confirm.'
+levels:
+  E:
+    word: Immediate
+    nas_tier: 1
+    rule: cardiac or respiratory arrest, or imminent death (arrest pathway)
+  D:
+    word: Emergency
+    nas_tier: 1
+    rule: every other time-critical case, including anything the sources are silent
+      on within tier 1
+  C:
+    word: Urgent
+    nas_tier: 2
+    rule: not immediately life-threatening but the source asks for monitoring and
+      early transfer
+  B:
+    word: Standard
+    nas_tier: 2
+    rule: tier 2 where the source says the condition is rarely life-threatening and
+      no red flag is present
+  A:
+    word: Routine
+    nas_tier: 3
+    rule: non-emergency or transport request only

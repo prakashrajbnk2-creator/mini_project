@@ -1,0 +1,36 @@
+note: Region-relevant complaints NOT in the v1.0 freeze set (NAS reporting categories
+  the 10 plan complaints do not cover).
+basis: SRC-IN-002 p.61-62 case categories; SRC-IN-001 chapters named below
+candidates:
+- id: EXT-OB
+  nas_category: obstetric
+  name: obstetric emergencies (labour, bleeding, eclampsia, imminent delivery)
+  source_page: SRC-IN-001 p.41-48 (read)
+  nemsis_tag: TODO_VERIFY
+  note: SZ-D-03 and ABD-D-02 already cover two time-critical cases; NAS p.53 names
+    labour with bleeding or convulsions as time-critical
+- id: EXT-POISON
+  nas_category: poisoning
+  name: poisoning
+  source_page: SRC-IN-001 p.37-38 (read)
+  nemsis_tag: TODO_VERIFY
+- id: EXT-SNAKE
+  nas_category: snake bite
+  name: snake bite
+  source_page: SRC-IN-001 p.35, 38 (read)
+  nemsis_tag: TODO_VERIFY
+- id: EXT-BURN
+  nas_category: burns
+  name: burns
+  source_page: SRC-IN-001 chapter named on p.2; content not read
+  nemsis_tag: TODO_VERIFY
+- id: EXT-HEAT
+  nas_category: heat stroke
+  name: heat stroke
+  source_page: SRC-IN-001 chapter named on p.2; content not read
+  nemsis_tag: TODO_VERIFY
+- id: EXT-NEWBORN
+  nas_category: newborn
+  name: newborn emergencies
+  source_page: not read
+  nemsis_tag: TODO_VERIFY

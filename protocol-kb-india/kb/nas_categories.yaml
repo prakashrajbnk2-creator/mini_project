@@ -1,0 +1,21 @@
+source: SRC-IN-002 p.61-62 (emergency case data list)
+categories:
+- obstetric
+- newborn
+- child (1 month to under 18 years, excluding newborns)
+- road traffic injury
+- other trauma (excluding road traffic injury and burns)
+- burns
+- cardiovascular
+- poisoning
+- hanging and drowning
+- snake bite
+- heat stroke
+- other medical
+not_covered_by_v1_0:
+- newborn
+- burns
+- poisoning
+- snake bite
+- heat stroke
+- hanging (drowning is covered by ARR-E-04)

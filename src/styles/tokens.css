@@ -1,0 +1,108 @@
+/* ============================================================
+   Triage Assistant — design tokens
+   Single source of truth. Everything else consumes these.
+   ============================================================ */
+
+:root {
+  /* ---- Colour: light ---- */
+  --bg: #fafaf9;
+  --surface: #ffffff;
+  --surface-2: #f4f4f2;
+  --border: #e7e7e4;
+  --border-strong: #d6d6d1;
+  --text: #111113;
+  --text-soft: #5b5b63;
+  --text-faint: #6b6b74; /* AA on bg, surface and surface-2 */
+  --accent: #2457f5;
+  --accent-hover: #1c46d0;
+  --accent-contrast: #ffffff;
+  --danger: #c62318; /* AA at 11px on its own 8% tint */
+  --warn: #a5410a;
+  --ok: #067647;
+  --live: #d92d20;
+
+  /* status tints — 8% fill, 20% border (computed from the status colour) */
+  --surface-3: #eaeae7;
+  --danger-tint: color-mix(in srgb, var(--danger) 8%, transparent);
+  --danger-line: color-mix(in srgb, var(--danger) 20%, transparent);
+  --warn-tint: color-mix(in srgb, var(--warn) 8%, transparent);
+  --warn-line: color-mix(in srgb, var(--warn) 20%, transparent);
+  --ok-tint: color-mix(in srgb, var(--ok) 8%, transparent);
+  --ok-line: color-mix(in srgb, var(--ok) 20%, transparent);
+  --accent-tint: color-mix(in srgb, var(--accent) 8%, transparent);
+  --accent-line: color-mix(in srgb, var(--accent) 20%, transparent);
+
+  /* ---- Radii (two, on purpose) ---- */
+  --r-card: 10px;
+  --r-pill: 999px;
+
+  /* ---- Elevation ---- */
+  --shadow-pop: 0 12px 32px -4px rgba(0, 0, 0, 0.08), 0 4px 12px -2px rgba(0, 0, 0, 0.03);
+  --shadow-hair: 0 1px 2px rgba(0, 0, 0, 0.04);
+  --shadow-card: 0 1px 3px 0 rgba(0, 0, 0, 0.03), 0 1px 2px -1px rgba(0, 0, 0, 0.02);
+
+  /* ---- Motion ---- */
+  --dur-fast: 120ms;
+  --dur-base: 200ms;
+  --dur-slow: 320ms;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+
+  /* ---- Type ---- */
+  --font-sans: 'Geist Sans', 'Noto Sans Devanagari', 'Noto Sans Kannada', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'Geist Mono', 'Noto Sans Devanagari', 'Noto Sans Kannada', ui-monospace, 'SF Mono', Menlo, monospace;
+
+  --fs-display: 56px;
+  --lh-display: 60px;
+  --fs-h1: 32px;
+  --lh-h1: 38px;
+  --fs-h2: 22px;
+  --lh-h2: 28px;
+  --fs-h3: 16px;
+  --lh-h3: 24px;
+  --fs-body: 14px;
+  --lh-body: 22px;
+  --fs-small: 12px;
+  --lh-small: 16px;
+  --fs-label: 11px;
+  --lh-label: 16px;
+
+  /* ---- Layout ---- */
+  --w-console: 1440px;
+
+  /* skeleton fill and shimmer */
+  --skeleton-a: color-mix(in srgb, var(--text) 5%, transparent);
+  --skeleton-b: color-mix(in srgb, var(--text) 9%, transparent);
+}
+
+.dark {
+  --bg: #0b0c0e;
+  --surface: #121316;
+  --surface-2: #181a1e;
+  --surface-3: #1f2228;
+  --border: #24262b;
+  --border-strong: #33363d;
+  --text: #ededef;
+  --text-soft: #9a9ba3;
+  --text-faint: #8a8b93; /* AA on bg, surface and surface-2 */
+  --accent: #5b82ff;
+  --accent-hover: #7b9bff;
+  --accent-contrast: #0b0c0e;
+  --danger: #ff7a70;
+  --warn: #f0a95a;
+  --ok: #5fd39a;
+  --live: #ff7a70;
+
+  --shadow-pop: 0 16px 36px rgba(0, 0, 0, 0.5), 0 4px 12px rgba(0, 0, 0, 0.4);
+  --shadow-hair: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-card: 0 1px 3px 0 rgba(0, 0, 0, 0.3), 0 1px 2px -1px rgba(0, 0, 0, 0.2);
+}
+
+/* Reduced motion: keep colour/opacity, drop movement. */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-fast: 0ms;
+    --dur-base: 0ms;
+    --dur-slow: 0ms;
+  }
+}

@@ -1,0 +1,137 @@
+region: IN
+global:
+- phrase: not responding
+  source: SRC-IN-001 p.5-6
+- phrase: not answering
+  source: SRC-IN-001 p.5-6
+- phrase: unresponsive
+  source: SRC-IN-001 p.5-6
+- phrase: will not wake up
+  source: SRC-IN-001 p.32
+- phrase: not waking up
+  source: SRC-IN-001 p.32
+- phrase: unconscious
+  source: SRC-IN-001 p.32
+- phrase: collapsed
+  source: TODO_SOURCE
+- phrase: on the floor
+  source: TODO_SOURCE (weak cue, keep for hand-off)
+- phrase: passed out
+  source: SRC-IN-001 p.32
+- phrase: not breathing
+  source: SRC-IN-001 p.8
+- phrase: not breathing normally
+  source: SRC-IN-001 p.8
+- phrase: stopped breathing
+  source: SRC-IN-001 p.8
+- phrase: only gasping
+  source: SRC-IN-001 p.8
+- phrase: gasping
+  source: SRC-IN-001 p.8
+- phrase: no pulse
+  source: SRC-IN-001 p.8
+- phrase: blue lips
+  source: TODO_SOURCE
+- phrase: grey lips
+  source: TODO_SOURCE
+- phrase: turning blue
+  source: TODO_SOURCE
+- phrase: cannot breathe
+  source: SRC-IN-001 p.34 (breathing assessment)
+- phrase: severe breathlessness
+  source: SRC-IN-001 p.34
+- phrase: cannot speak
+  source: SRC-IN-001 p.33
+- phrase: swollen tongue
+  source: SRC-IN-001 p.33
+- phrase: swollen lips
+  source: SRC-IN-001 p.33
+- phrase: swollen face
+  source: SRC-IN-001 p.33
+- phrase: throat closing
+  source: SRC-IN-001 p.33
+- phrase: blood is spurting
+  source: SRC-IN-001 p.52
+- phrase: bleeding will not stop
+  source: SRC-IN-001 p.52
+- phrase: face is swollen
+  source: SRC-IN-001 p.33
+- phrase: lips are swollen
+  source: SRC-IN-001 p.33
+- phrase: lips swollen
+  source: SRC-IN-001 p.33
+- phrase: face swollen
+  source: SRC-IN-001 p.33
+- phrase: vomiting blood
+  source: SRC-IN-001 p.31
+- phrase: chest pain and fainted
+  source: TODO_SOURCE
+by_complaint:
+  ARR:
+  - phrase: no pulse
+    source: SRC-IN-001 p.8
+  CP:
+  - phrase: chest pain and fainted
+    source: TODO_SOURCE
+  - phrase: cold and sweaty
+    source: SRC-IN-001 p.34 (poor perfusion)
+  - phrase: clammy
+    source: SRC-IN-001 p.34
+  BR:
+  - phrase: cannot speak full sentences
+    source: SRC-IN-001 p.33
+  - phrase: noisy breathing
+    source: SRC-IN-001 p.33 (stridor)
+  - phrase: drooling
+    source: SRC-IN-001 p.33
+  STR:
+  - phrase: face drooping
+    source: SRC-IN-001 p.37
+  - phrase: face is drooping
+    source: SRC-IN-001 p.37
+  - phrase: slurred speech
+    source: SRC-IN-001 p.37
+  - phrase: speech is slurred
+    source: SRC-IN-001 p.37
+  - phrase: arm weakness
+    source: SRC-IN-001 p.37
+  UNC:
+  - phrase: fainted more than once
+    source: TODO_SOURCE
+  SZ:
+  - phrase: fits again and again
+    source: TODO_SOURCE
+  - phrase: pregnant and fitting
+    source: SRC-IN-001 p.42
+  BLD:
+  - phrase: blood is spurting
+    source: SRC-IN-001 p.52
+  - phrase: pale and cold
+    source: SRC-IN-001 p.52
+  - phrase: bone is visible
+    source: SRC-IN-001 p.60-61
+  ALG:
+  - phrase: swelling of face
+    source: SRC-IN-001 p.33
+  - phrase: throat is tight
+    source: SRC-IN-001 p.33
+  - phrase: hives and breathless
+    source: SRC-IN-001 p.33
+  ABD:
+  - phrase: vomiting blood
+    source: SRC-IN-001 p.31
+  - phrase: black stools
+    source: SRC-IN-001 p.35 (occult GI bleed)
+  - phrase: pregnant and bleeding
+    source: SRC-IN-001 p.41
+  FALL:
+  - phrase: fell from height
+    source: SRC-IN-001 p.54
+  - phrase: cannot move legs
+    source: SRC-IN-001 p.54
+  - phrase: hit head and vomiting
+    source: SRC-IN-001 p.54
+  OTH:
+  - phrase: not breathing
+    source: SRC-IN-001 p.8
+rule: Any hit forces a RED_FLAG hand-off regardless of confidence (project plan).

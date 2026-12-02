@@ -1,0 +1,125 @@
+region: IN
+kb_version: v1.0-draft
+complaints:
+- complaint_id: ARR
+  name: cardiac or respiratory arrest
+  prefix: ARR
+  nemsis_tag:
+    element: eDispatch.01
+    code: '2301019'
+    label: Cardiac Arrest/Death
+    verified: true
+    note: ''
+  in_scope_v1: true
+  region: IN
+- complaint_id: CP
+  name: chest pain
+  prefix: CP
+  nemsis_tag:
+    element: eDispatch.01
+    code: '2301021'
+    label: Chest Pain (Non-Traumatic)
+    verified: true
+    note: ''
+  in_scope_v1: true
+  region: IN
+- complaint_id: BR
+  name: breathing problems
+  prefix: BR
+  nemsis_tag:
+    element: eDispatch.01
+    code: '2301013'
+    label: Breathing Problem
+    verified: true
+    note: ''
+  in_scope_v1: true
+  region: IN
+- complaint_id: STR
+  name: stroke
+  prefix: STR
+  nemsis_tag:
+    element: eDispatch.01
+    code: '2301067'
+    label: Stroke/CVA
+    verified: true
+    note: ''
+  in_scope_v1: true
+  region: IN
+- complaint_id: UNC
+  name: unconscious or fainting
+  prefix: UNC
+  nemsis_tag:
+    element: eDispatch.01
+    code: '2301077'
+    label: Unconscious/Fainting/Near-Fainting
+    verified: false
+    note: code inferred from list order in the v3.5 XSD page; verify
+  in_scope_v1: true
+  region: IN
+- complaint_id: SZ
+  name: seizure
+  prefix: SZ
+  nemsis_tag:
+    element: eDispatch.01
+    code: '2301025'
+    label: Convulsions/Seizure
+    verified: true
+    note: ''
+  in_scope_v1: true
+  region: IN
+- complaint_id: BLD
+  name: bleeding or trauma
+  prefix: BLD
+  nemsis_tag:
+    element: eDispatch.01
+    code: '2301045'
+    label: Hemorrhage/Laceration
+    verified: true
+    note: also 2301073 Traumatic Injury, 2301069 Traffic/Transportation Incident
+  in_scope_v1: true
+  region: IN
+- complaint_id: ALG
+  name: allergic reaction
+  prefix: ALG
+  nemsis_tag:
+    element: eDispatch.01
+    code: '2301003'
+    label: Allergic Reaction/Stings
+    verified: true
+    note: ''
+  in_scope_v1: true
+  region: IN
+- complaint_id: ABD
+  name: abdominal pain
+  prefix: ABD
+  nemsis_tag:
+    element: eDispatch.01
+    code: '2301001'
+    label: Abdominal Pain/Problems
+    verified: true
+    note: ''
+  in_scope_v1: true
+  region: IN
+- complaint_id: FALL
+  name: fall
+  prefix: FALL
+  nemsis_tag:
+    element: eDispatch.01
+    code: TODO_VERIFY
+    label: Falls
+    verified: false
+    note: expected 2301033 by list order; not yet confirmed
+  in_scope_v1: true
+  region: IN
+- complaint_id: OTH
+  name: non-emergency or transport request
+  prefix: OTH
+  nemsis_tag:
+    element: eDispatch.01
+    code: TODO_VERIFY
+    label: (no direct NEMSIS value)
+    verified: false
+    note: added only to carry the NAS tier 3 category (SRC-IN-002 p.54); not one of
+      the 10 plan complaints
+  in_scope_v1: false
+  region: IN
