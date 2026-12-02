@@ -1,0 +1,290 @@
+{
+  "split": "test",
+  "test_calls": 528,
+  "test_scenarios": 132,
+  "wer_by_noise": {
+    "1": 0.0752,
+    "2": 0.1671,
+    "3": 0.2761
+  },
+  "B0": {
+    "n_total": 528,
+    "n_answered": 528,
+    "coverage": 1.0,
+    "accuracy": 0.5019,
+    "balanced_accuracy": 0.4771,
+    "macro_f1": 0.455,
+    "under_triage_rate": 0.4091,
+    "over_triage_rate": 0.089,
+    "severe_miss_count": 0,
+    "mean_expected_cost": 2.8939,
+    "ece": 0.3741,
+    "mean_confidence": 0.876,
+    "confidence_accuracy_gap": 0.3741,
+    "citation_validity": null,
+    "hallucination_rate": null,
+    "escalation_precision": null,
+    "escalation_recall": 0.0,
+    "high_urgency_de_recall": 0.5143,
+    "clean_accuracy": 0.5606,
+    "noisy_accuracy": 0.4823,
+    "noise_drop": 0.0783,
+    "accuracy_by_noise_level": {
+      "0": 0.5606,
+      "1": 0.5227,
+      "2": 0.4621,
+      "3": 0.4621
+    },
+    "mean_latency_ms": 0.02,
+    "confusion_matrix": [
+      [
+        12,
+        0,
+        7,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        16,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        63,
+        2,
+        7
+      ],
+      [
+        0,
+        0,
+        127,
+        111,
+        14
+      ],
+      [
+        0,
+        0,
+        77,
+        12,
+        79
+      ]
+    ],
+    "reliability_bins": [
+      {
+        "bin_low": 0.0,
+        "bin_high": 0.1,
+        "count": 0,
+        "avg_conf": null,
+        "accuracy": null
+      },
+      {
+        "bin_low": 0.1,
+        "bin_high": 0.2,
+        "count": 0,
+        "avg_conf": null,
+        "accuracy": null
+      },
+      {
+        "bin_low": 0.2,
+        "bin_high": 0.3,
+        "count": 0,
+        "avg_conf": null,
+        "accuracy": null
+      },
+      {
+        "bin_low": 0.3,
+        "bin_high": 0.4,
+        "count": 0,
+        "avg_conf": null,
+        "accuracy": null
+      },
+      {
+        "bin_low": 0.4,
+        "bin_high": 0.5,
+        "count": 0,
+        "avg_conf": null,
+        "accuracy": null
+      },
+      {
+        "bin_low": 0.5,
+        "bin_high": 0.6,
+        "count": 0,
+        "avg_conf": null,
+        "accuracy": null
+      },
+      {
+        "bin_low": 0.6,
+        "bin_high": 0.7,
+        "count": 0,
+        "avg_conf": null,
+        "accuracy": null
+      },
+      {
+        "bin_low": 0.7,
+        "bin_high": 0.8,
+        "count": 0,
+        "avg_conf": null,
+        "accuracy": null
+      },
+      {
+        "bin_low": 0.8,
+        "bin_high": 0.9,
+        "count": 290,
+        "avg_conf": 0.8437,
+        "accuracy": 0.2172
+      },
+      {
+        "bin_low": 0.9,
+        "bin_high": 1.0,
+        "count": 238,
+        "avg_conf": 0.9155,
+        "accuracy": 0.8487
+      }
+    ],
+    "severe_miss_cases": []
+  },
+  "B1": {
+    "n_total": 528,
+    "n_answered": 528,
+    "coverage": 1.0,
+    "accuracy": 0.9583,
+    "balanced_accuracy": 0.8914,
+    "macro_f1": 0.9246,
+    "under_triage_rate": 0.0076,
+    "over_triage_rate": 0.0341,
+    "severe_miss_count": 0,
+    "mean_expected_cost": 0.1174,
+    "ece": 0.0716,
+    "mean_confidence": 0.9051,
+    "confidence_accuracy_gap": -0.0532,
+    "citation_validity": null,
+    "hallucination_rate": null,
+    "escalation_precision": null,
+    "escalation_recall": 0.0,
+    "high_urgency_de_recall": 1.0,
+    "clean_accuracy": 0.9621,
+    "noisy_accuracy": 0.9571,
+    "noise_drop": 0.005,
+    "accuracy_by_noise_level": {
+      "0": 0.9621,
+      "1": 0.9621,
+      "2": 0.9545,
+      "3": 0.9545
+    },
+    "mean_latency_ms": 2.92,
+    "confusion_matrix": [
+      [
+        12,
+        0,
+        0,
+        4,
+        4
+      ],
+      [
+        0,
+        16,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        64,
+        4,
+        4
+      ],
+      [
+        0,
+        0,
+        0,
+        250,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        4,
+        164
+      ]
+    ],
+    "reliability_bins": [
+      {
+        "bin_low": 0.0,
+        "bin_high": 0.1,
+        "count": 0,
+        "avg_conf": null,
+        "accuracy": null
+      },
+      {
+        "bin_low": 0.1,
+        "bin_high": 0.2,
+        "count": 0,
+        "avg_conf": null,
+        "accuracy": null
+      },
+      {
+        "bin_low": 0.2,
+        "bin_high": 0.3,
+        "count": 0,
+        "avg_conf": null,
+        "accuracy": null
+      },
+      {
+        "bin_low": 0.3,
+        "bin_high": 0.4,
+        "count": 0,
+        "avg_conf": null,
+        "accuracy": null
+      },
+      {
+        "bin_low": 0.4,
+        "bin_high": 0.5,
+        "count": 8,
+        "avg_conf": 0.4718,
+        "accuracy": 0.25
+      },
+      {
+        "bin_low": 0.5,
+        "bin_high": 0.6,
+        "count": 15,
+        "avg_conf": 0.5386,
+        "accuracy": 0.3333
+      },
+      {
+        "bin_low": 0.6,
+        "bin_high": 0.7,
+        "count": 22,
+        "avg_conf": 0.6569,
+        "accuracy": 0.7273
+      },
+      {
+        "bin_low": 0.7,
+        "bin_high": 0.8,
+        "count": 28,
+        "avg_conf": 0.7657,
+        "accuracy": 1.0
+      },
+      {
+        "bin_low": 0.8,
+        "bin_high": 0.9,
+        "count": 59,
+        "avg_conf": 0.858,
+        "accuracy": 1.0
+      },
+      {
+        "bin_low": 0.9,
+        "bin_high": 1.0,
+        "count": 396,
+        "avg_conf": 0.9584,
+        "accuracy": 1.0
+      }
+    ],
+    "severe_miss_cases": []
+  }
+}

@@ -1,0 +1,264 @@
+{
+  "model_version": "b1-tfidf-svm-0.9",
+  "best_C": 2.0,
+  "cv_results": [
+    {
+      "C": 0.1,
+      "cv_balanced_accuracy": 0.9778,
+      "cv_accuracy": 0.9583,
+      "cv_macro_f1": 0.9789
+    },
+    {
+      "C": 0.25,
+      "cv_balanced_accuracy": 0.9796,
+      "cv_accuracy": 0.9621,
+      "cv_macro_f1": 0.9807
+    },
+    {
+      "C": 0.5,
+      "cv_balanced_accuracy": 0.9831,
+      "cv_accuracy": 0.9697,
+      "cv_macro_f1": 0.9843
+    },
+    {
+      "C": 1.0,
+      "cv_balanced_accuracy": 0.9839,
+      "cv_accuracy": 0.9716,
+      "cv_macro_f1": 0.9852
+    },
+    {
+      "C": 2.0,
+      "cv_balanced_accuracy": 0.9848,
+      "cv_accuracy": 0.9735,
+      "cv_macro_f1": 0.9861
+    },
+    {
+      "C": 4.0,
+      "cv_balanced_accuracy": 0.9839,
+      "cv_accuracy": 0.9716,
+      "cv_macro_f1": 0.9852
+    }
+  ],
+  "train_samples": 528,
+  "train_scenarios": 132,
+  "train_accuracy": 1.0,
+  "classes": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "top_features_per_level": {
+    "A": [
+      {
+        "term": "patient",
+        "weight": 0.2922
+      },
+      {
+        "term": "comfortable",
+        "weight": 0.2922
+      },
+      {
+        "term": "comfortable and",
+        "weight": 0.2577
+      },
+      {
+        "term": "trouble at",
+        "weight": 0.256
+      },
+      {
+        "term": "awake comfortable",
+        "weight": 0.2422
+      },
+      {
+        "term": "trouble",
+        "weight": 0.2185
+      },
+      {
+        "term": "patient is",
+        "weight": 0.1861
+      },
+      {
+        "term": "book",
+        "weight": 0.1857
+      },
+      {
+        "term": "book an",
+        "weight": 0.1857
+      },
+      {
+        "term": "normally no",
+        "weight": 0.1806
+      }
+    ],
+    "B": [
+      {
+        "term": "move",
+        "weight": 0.3821
+      },
+      {
+        "term": "no head",
+        "weight": 0.3499
+      },
+      {
+        "term": "hurts to",
+        "weight": 0.2428
+      },
+      {
+        "term": "no neck",
+        "weight": 0.2428
+      },
+      {
+        "term": "head",
+        "weight": 0.2338
+      },
+      {
+        "term": "fine",
+        "weight": 0.217
+      },
+      {
+        "term": "fine no",
+        "weight": 0.2142
+      },
+      {
+        "term": "move fine",
+        "weight": 0.2037
+      },
+      {
+        "term": "please hurts",
+        "weight": 0.2
+      },
+      {
+        "term": "to move",
+        "weight": 0.1993
+      }
+    ],
+    "C": [
+      {
+        "term": "and no",
+        "weight": 0.4274
+      },
+      {
+        "term": "problem",
+        "weight": 0.3331
+      },
+      {
+        "term": "and talking",
+        "weight": 0.3139
+      },
+      {
+        "term": "pressure",
+        "weight": 0.289
+      },
+      {
+        "term": "talking",
+        "weight": 0.288
+      },
+      {
+        "term": "problem and",
+        "weight": 0.2869
+      },
+      {
+        "term": "spread",
+        "weight": 0.2757
+      },
+      {
+        "term": "awake and",
+        "weight": 0.2748
+      },
+      {
+        "term": "properly now",
+        "weight": 0.2508
+      },
+      {
+        "term": "stopped after",
+        "weight": 0.2488
+      }
+    ],
+    "D": [
+      {
+        "term": "but",
+        "weight": 0.38
+      },
+      {
+        "term": "seen",
+        "weight": 0.314
+      },
+      {
+        "term": "seen in",
+        "weight": 0.314
+      },
+      {
+        "term": "no vomit",
+        "weight": 0.314
+      },
+      {
+        "term": "vomit",
+        "weight": 0.314
+      },
+      {
+        "term": "vomit seen",
+        "weight": 0.314
+      },
+      {
+        "term": "is",
+        "weight": 0.3046
+      },
+      {
+        "term": "is moving",
+        "weight": 0.2903
+      },
+      {
+        "term": "the mouth",
+        "weight": 0.2741
+      },
+      {
+        "term": "confused",
+        "weight": 0.2699
+      }
+    ],
+    "E": [
+      {
+        "term": "not",
+        "weight": 0.8403
+      },
+      {
+        "term": "not breathing",
+        "weight": 0.3009
+      },
+      {
+        "term": "rise",
+        "weight": 0.2899
+      },
+      {
+        "term": "not moving",
+        "weight": 0.2749
+      },
+      {
+        "term": "noisy",
+        "weight": 0.2511
+      },
+      {
+        "term": "chest rise",
+        "weight": 0.2491
+      },
+      {
+        "term": "out",
+        "weight": 0.2475
+      },
+      {
+        "term": "deep",
+        "weight": 0.2471
+      },
+      {
+        "term": "not breething",
+        "weight": 0.2403
+      },
+      {
+        "term": "at",
+        "weight": 0.2358
+      }
+    ]
+  }
+}
